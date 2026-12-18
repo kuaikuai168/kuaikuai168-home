@@ -9,8 +9,6 @@ https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
 #EXTINF:-1, ACL Cornhole TV (1080p)
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
-#EXTINF:-1, ADO TV (720p)
-https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 #EXTINF:-1, Al Iraqia Sport (720p)
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 #EXTINF:-1, Alkass Eight (1080p)
@@ -27,6 +25,8 @@ http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 #EXTINF:-1, Alkass SHOOF 2 (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1, Alkass SHOOF 3 (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
 #EXTINF:-1, Alkass SHOOF (1080p)
 http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
 #EXTINF:-1, Alkass Six (1080p)
