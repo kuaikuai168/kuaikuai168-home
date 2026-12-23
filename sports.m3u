@@ -1,41 +1,41 @@
 #EXTM3U
-#EXTINF:-1, TVR Sport (1440p)
-https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
-#EXTINF:-1, IRIB 3 (1082p)
-http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8
-#EXTINF:-1, TyC Sports (1080p)
-https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
-#EXTINF:-1, America Sports (1080p)
-http://200.50.155.180:8010/play/a0h0d/index.m3u8
-#EXTINF:-1, Red Bull TV SD (1080p)
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
-#EXTINF:-1, Cricket Gold (1080p)
-https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-#EXTINF:-1, Fox Sports News (1080p)
-https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-#EXTINF:-1, FUEL TV AU (1080p)
-https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8
-#EXTINF:-1, Racer Network (1080p)
-https://amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungau/playlist.m3u8
-#EXTINF:-1, Trace Sport Stars (1080p)
-https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1, Entel Gol+ (1080p)
-http://186.33.57.100:8000/play/a2il/index.m3u8
-#EXTINF:-1, Tigo Sports (1080p)
-http://186.33.57.100:8000/play/a27r/index.m3u8
-#EXTINF:-1, NBA TV Canada (1080p)
-http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
-#EXTINF:-1, TNT Sports Premium ArgentinaHD (1080p)
-http://181.78.79.131:8000/play/a0q9
-#EXTINF:-1, CCTV-16 HD (1080p)
-http://74.91.26.218:82/live/cctv16hd.m3u8
-#EXTINF:-1, Win Sports (1080p)
-http://138.121.15.230:9002/WIN-SPORT/index.m3u8
-#EXTINF:-1, Win+ Futbol (1080p)
-http://190.61.42.218:9000/play/a01s/index.m3u8
-#EXTINF:-1, More Than Sports TV (1080p)
-https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8
-#EXTINF:-1, World of Freesports (1080p)
-https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1, Real Madrid TV (1080p)
-http://90.163.85.113:8093/stream/26/index.m3u8
+#EXTINF:-1, 30A Golf Kingdom (720p)
+https://30a-tv.com/feeds/vidaa/golf.m3u8
+#EXTINF:-1, A Spor SD (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+#EXTINF:-1, ACC Digital Network (1080p)
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1, ACC Network (1080p)
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+#EXTINF:-1, ACI Sport TV SD (1080p)
+https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
+#EXTINF:-1, ACL Cornhole TV (1080p)
+https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
+#EXTINF:-1, Al Iraqia Sport (720p)
+https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
+#EXTINF:-1, Alkass Eight (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8
+#EXTINF:-1, Alkass Five (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8
+#EXTINF:-1, Alkass Four (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8
+#EXTINF:-1, Alkass Nine (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
+#EXTINF:-1, Alkass One (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8
+#EXTINF:-1, Alkass Seven (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
+#EXTINF:-1, Alkass SHOOF 2 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8
+#EXTINF:-1, Alkass SHOOF 3 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8
+#EXTINF:-1, Alkass SHOOF (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8
+#EXTINF:-1, Alkass Six (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8
+#EXTINF:-1, Alkass Ten (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8
+#EXTINF:-1, Alkass Three (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8
+#EXTINF:-1, Alkass Two (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8
